@@ -1,0 +1,13 @@
+﻿experiment,configuration,repeat,seconds
+Cache,Uncached CSV,1,0.736532900002203
+Cache,Uncached CSV,2,0.5561623000103282
+Cache,Uncached CSV,3,0.6627152000000933
+Cache,Cached DataFrame,1,0.2938264000113122
+Cache,Cached DataFrame,2,0.2686637000006158
+Cache,Cached DataFrame,3,0.2698692999983905
+Shuffle,4 partitions,1,0.2289483999920776
+Shuffle,4 partitions,2,0.220195199988666
+Shuffle,4 partitions,3,0.3063377000071341
+Shuffle,16 partitions,1,0.37465460000385065
+Shuffle,16 partitions,2,0.40488360000017565
+Shuffle,16 partitions,3,0.37457549999817275

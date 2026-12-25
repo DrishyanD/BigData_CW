@@ -1,0 +1,27 @@
+﻿model,feature,coefficient
+LR baseline,LapNumber,-0.010675738304069846
+LR baseline,Stint,0.353508990618105
+LR baseline,TyreLife,0.04955644070999515
+LR baseline,Position,-0.0010946258121412884
+LR baseline,LapTime_s,0.00633569804820705
+LR baseline,compound_vec_MEDIUM,-0.03839256671478347
+LR baseline,compound_vec_HARD,-0.008966498069122544
+LR baseline,compound_vec_SOFT,0.2457891684686898
+LR baseline,compound_vec_INTERMEDIATE,-0.24563101892607359
+LR baseline,compound_vec_WET,-1.2121582194648377
+LR baseline,compound_vec___unknown,0.0
+LR baseline,compound_vec_invalidValues,0.0
+LR baseline,(intercept),-3.8911706759662246
+LR improved,LapNumber,-0.009197466423212381
+LR improved,Stint,0.3830849280216827
+LR improved,TyreLife,0.05360072283138565
+LR improved,Position,0.0019026309350370317
+LR improved,LapTime_s,0.006183603922557708
+LR improved,compound_vec_MEDIUM,-0.10719548438713664
+LR improved,compound_vec_HARD,-0.023341761435827203
+LR improved,compound_vec_SOFT,0.3740747490385129
+LR improved,compound_vec_INTERMEDIATE,-0.2560473114742153
+LR improved,compound_vec_WET,-1.0807209386418453
+LR improved,compound_vec___unknown,0.0
+LR improved,compound_vec_invalidValues,0.0
+LR improved,(intercept),-1.9272298652642947

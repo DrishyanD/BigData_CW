@@ -1,0 +1,6 @@
+﻿stage,trial,trial_f1,retained_model,retained_f1,threshold,f1_gain
+01 Default LR,LR baseline,0.003980680430975002,LR baseline,0.003980680430975002,0.5,0.0
+02 Feature engineering,LR engineered,0.0,LR baseline,0.003980680430975002,0.5,0.0
+03 Class weighting,LR weighted,0.6274695344168383,LR weighted,0.6274695344168383,0.5,0.6234888539858633
+04 Regularisation,LR ridge,0.6291040728547823,LR ridge,0.6291040728547823,0.5,0.6251233924238073
+05 Threshold optimisation,LR improved,0.6343100636540586,LR improved,0.6343100636540586,0.45,0.6303293832230836
